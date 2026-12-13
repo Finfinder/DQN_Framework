@@ -1,4 +1,4 @@
 {
-    "sonarCloudOrganization": "finfinder",
-    "projectKey": "Finfinder_DQN_Framework"
+    "sonarQubeUri": "http://localhost:9000",
+    "projectKey": "DQN_Framework"
 }
